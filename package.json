@@ -60,7 +60,7 @@
     "npm-check-updates": "23.1.1",
     "prettier": "3.10.3",
     "prettier-plugin-java": "2.12.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "rollup": "4.71.1",
     "swiftlint": "2.0.0",
     "typescript": "5.9.3"
